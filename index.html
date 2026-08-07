@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+    if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+    }
+</script>
+
+   <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Feliz Aniversário ❤️</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+
+</head>
+
+<body>
+
+    <div class="efeitos"></div>
+
+   <section class="hero">
+
+    <div class="overlay"></div>
+    <canvas id="stars"></canvas>
+
+ <img src="assets/images/lua.png" class="lua" alt="">
+
+    <div class="hero-content">
+
+        <span class="subtitle">
+            Uma pequena surpresa...
+        </span>
+
+        <h1>
+            Feliz Aniversário,
+            <span class="nome">Sah</span> ❤️
+        </h1>
+
+        <p>
+            Fiz este pequeno presente para mostrar
+            o quanto você é especial.
+        </p>
+
+        <button id="startButton">
+            🎁 Abrir meu presente
+        </button>
+
+    </div>
+
+    <div class="scroll-indicator">
+        ↓
+    </div>
+
+</section>
+
+
+<section class="surpresa-section">
+
+    <div class="surpresa-content">
+
+        <h2>
+            Para você ❤️
+        </h2>
+
+        <p>
+            Cada momento ao seu lado é especial.
+            Espero que esse pequeno presente consiga mostrar
+            um pouco do carinho que sinto por você.
+        </p>
+
+
+        <div class="galeria">
+
+
+            <div class="foto">
+                <img src="assets/images/foto1.png" alt="Foto dela">                                 
+                <span>Desde pequena, uma pessoa especial ❤️</span>
+            </div>
+
+
+            <div class="foto">
+                <img src="assets/images/foto2.png" alt="Foto dela">
+                <span>Uma história cheia de momentos únicos ✨</span>
+            </div>
+
+
+            <div class="foto">
+                <img src="assets/images/foto3.png" alt="Foto dela">
+                <span>A mesma essência, o mesmo sorriso 💖</span>
+            </div>
+
+            <section class="jogo-coracoes">
+
+    <h2>
+        Encontre todos os corações ❤️
+    </h2>
+
+
+    <p>
+        Existe uma pequena surpresa escondida...
+    </p>
+
+
+    <div id="areaCoracoes"></div>
+
+
+    <div id="mensagemCoracoes"></div>
+
+</section>
+
+<section class="vela-jogo">
+
+
+    <h2>
+        Faça um pedido 🎂
+    </h2>
+
+
+    <p>
+        Apague a vela e faça um desejo ❤️
+    </p>
+
+
+
+    <div class="bolo">
+
+
+        <div class="chama" id="chama">
+
+        </div>
+
+
+        <div class="pavio">
+
+        </div>
+
+
+        <div class="vela">
+
+        </div>
+
+
+        <div class="bolo-base">
+
+        </div>
+
+
+        <div class="fumaca" id="fumaca">
+
+        </div>
+
+
+    </div>
+
+
+
+    <div id="mensagemVela">
+
+    </div>
+
+
+</section>
+
+<section class="jardim-jogo">
+
+
+    <h2>
+        Crie um jardim 🌸
+    </h2>
+
+
+    <p>
+        Cada flor representa um desejo bonito para você ❤️
+    </p>
+
+
+    <div id="jardim">
+
+
+    </div>
+
+
+    <div id="mensagemJardim">
+
+    </div>
+
+
+</section>
+
+<section class="estrela-jogo">
+
+
+    <h2>
+        Desenhe uma estrela para guardar ⭐
+    </h2>
+
+
+    <p>
+        Faça um desenho especial e ele ficará guardado ❤️
+    </p>
+
+
+    <canvas id="canvasEstrela"></canvas>
+
+
+    <div class="botoesEstrela">
+
+        <button id="salvarEstrela">
+            ⭐ Guardar estrela
+        </button>
+
+
+        <button id="limparEstrela">
+            🗑️ Apagar desenho
+        </button>
+
+    </div>
+
+
+    <div id="mensagemEstrela"></div>
+
+
+</section>
+<div class="carta-container">
+
+   <div class="envelope" id="envelope">
+
+    <div class="tampa"></div>
+
+    <div class="papel">
+
+        <h2>
+            Feliz aniversário ❤️
+        </h2>
+
+        <p>
+            Hoje é um dia muito especial,
+            porque é o dia em que uma pessoa incrível nasceu.
+
+            <br><br>
+
+            Quero que você saiba que você é alguém muito importante
+            e que merece tudo de melhor nesse mundo.
+
+            <br><br>
+
+            Nunca deixe de sorrir, porque o seu sorriso
+            deixa tudo mais bonito.
+
+            <br><br>
+
+            Espero que seu dia seja tão especial quanto você.
+
+            ❤️
+        </p>
+
+    </div>
+
+</div>
+
+
+<button id="abrirCarta">
+    💌 Abrir carta
+</button>
+
+
+</div> <!-- fecha carta-container -->
+
+<section class="carta-amor">
+
+    <div class="ceu-carta"></div>
+
+    <div class="carta-box">
+
+
+        <div class="brilho"></div>
+
+
+        <div class="decoracao">
+            ❤️
+        </div>
+
+
+        <h2>
+            Uma mensagem para você
+        </h2>
+
+
+        <p id="textoCarta"></p>
+
+
+        <div class="assinatura">
+            Com carinho ❤️
+        </div>
+
+
+    </div>
+
+
+</section>
+
+<section class="timeline">
+
+    <h2>
+        Momentos especiais ✨
+    </h2>
+
+
+    <div class="timeline-item">
+
+        <img 
+        src="assets/images/foto1.png"
+        alt="Foto dela"
+        >
+
+        <div class="timeline-text">
+
+            <h3>
+                 O começo de uma linda história ❤️
+            </h3>
+
+            <p>
+                 Desde pequena, você já carregava
+    esse jeito único que faz você ser especial.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="timeline-item">
+
+        <img 
+        src="assets/images/foto2.png"
+        alt="Foto dela"
+        >
+
+        <div class="timeline-text">
+
+            <h3>
+                Cada fase construiu quem você é ✨
+            </h3>
+
+            <p>
+                Cada momento, cada sorriso e cada lembrança
+    ajudaram a formar a pessoa incrível que você se tornou.
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="timeline-item">
+
+        <img 
+        src="assets/images/foto3.png"
+        alt="Foto dela"
+        >
+
+        <div class="timeline-text">
+
+            <h3>
+                 Hoje é o seu dia 🎂
+            </h3>
+
+            <p>
+                 Que você continue crescendo, sonhando e conquistando
+    tudo aquilo que deseja.
+            </p>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+<section class="amor-mundo">
+
+
+    <h2>
+        Eu te amo em todos os idiomas ❤️
+    </h2>
+
+
+    <div class="lista-amor" id="listaAmor">
+
+    </div>
+
+
+    <div class="amor-final">
+
+        EU TE AMO ❤️
+
+    </div>
+
+
+</section>
+
+<section class="final">
+
+    <div class="final-content">
+
+        <h2>
+            Você é uma pessoa incrível ❤️
+        </h2>
+
+        <p>
+            Espero que seu dia seja tão especial
+            quanto você merece.
+        </p>
+
+        <button onclick="window.scrollTo({top:0, behavior:'smooth'})">
+
+            💖 Voltar ao início
+
+        </button>
+
+
+    </div>
+
+
+    <div class="coracoes">
+
+        ❤️ ❤️ ❤️ ❤️ ❤️
+
+    </div>
+
+
+</section>
+
+<audio id="musica">
+
+<source src="assets/music/musica.mp3" type="audio/mpeg">
+
+</audio>
+
+
+<button id="musicButton">
+    🎵
+</button>
+
+<script src="assets/js/particles.js"></script>
+<script src="assets/js/script.js"></script>

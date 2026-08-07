@@ -1,0 +1,156 @@
+/* ==========================
+   RESPONSIVIDADE MOBILE
+========================== */
+
+
+@media(max-width:900px){
+
+
+    .hero h1{
+
+        font-size:52px;
+
+    }
+
+
+
+    .hero p{
+
+        font-size:17px;
+
+    }
+
+
+
+    .lua{
+
+        width:170px;
+
+        top:5%;
+
+        right:5%;
+
+    }
+
+
+
+    .surpresa-content{
+
+        padding:20px;
+
+    }
+
+
+
+    .surpresa-content h2{
+
+        font-size:50px;
+
+    }
+
+
+
+    .galeria{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+
+
+    .foto{
+
+        width:min(90%,320px);
+
+    }
+
+
+
+    .timeline-item,
+    .timeline-item:nth-child(even){
+
+        flex-direction:column;
+
+        text-align:center;
+
+        gap:30px;
+
+    }
+
+
+
+    .timeline-item img{
+
+        width:280px;
+
+        height:350px;
+
+    }
+
+
+
+    .timeline h2{
+
+        font-size:50px;
+
+    }
+
+
+
+    .timeline-text h3{
+
+        font-size:35px;
+
+    }
+
+
+
+    .envelope{
+
+        width:90vw;
+
+        height:260px;
+
+    }
+
+
+
+    .papel{
+
+        padding:20px;
+
+    }
+
+
+
+    .papel h2{
+
+        font-size:32px;
+
+    }
+
+
+
+    .final h2{
+
+        font-size:50px;
+
+        padding:20px;
+
+    }
+
+
+
+    .final p{
+
+        font-size:18px;
+
+        padding:20px;
+
+    }
+
+
+
+}
